@@ -1,0 +1,40 @@
+﻿/*
+13. El laboratorio Kokumo Technologies está desarrollando el prototipo de un robot explorador cuyo sistema de tracción puede ser personalizado para que se adapte mejor al terreno.
+El robot, llamado KT-2020, tiene las siguientes características:
+● Número de serie: KT-2020-P
+● Potencia de tracción base (PTB): 10 hp
+● Tracción: cualquiera de las dos opciones desarrolladas.
+Los sistemas de tracción disponibles son:
+● Rueda de caucho: ideal para entornos urbanos, su uso le resta 1 hp al PTB y permite el rodado de hasta 100 km; cuando se gasta, debe reemplazarse.
+● Oruga: para todo tipo de terreno, le permite avanzar hasta 400 km antes de requerir reemplazo y resta 3 hp al PTB. Incorpora sensores Meke-M0 que le permiten conocer la temperatura.
+Analizar, diseñar, diagramar las relaciones e implementar el código.
+Crear instancias de cada una de las clases y asignarle al robot los distintos sistemas de tracción, procurando mostrar por pantalla los siguientes datos entre las distintas asignaciones: Número de serie, potencia de tracción final, tipo de tracción, cuanto puede avanzar y datos sobre cualquier característica adicional que posea.
+*/
+
+
+using ejercicios.Ejercicio13.Dominio;
+
+public class Program
+{
+  public static void Main()
+  {
+    Oruga oruga = new Oruga();
+    RuedaCaucho rueda = new RuedaCaucho();
+
+    Robot robotin = new Robot("KT-2020-P", 10, oruga);
+    Robot robotina = new Robot("KT-2020-P", 10, rueda);
+
+    robotin.MostrarRobot();
+    Console.WriteLine("-----------------------------------------------");
+    robotin.Recorrer(50);
+    robotin.MostrarRobot();
+    Console.WriteLine("-----------------------------------------------");
+
+    robotina.MostrarRobot();
+    Console.WriteLine("-----------------------------------------------");
+    robotina.Recorrer(150);
+    robotina.MostrarRobot();
+
+
+  }
+}
