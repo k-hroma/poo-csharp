@@ -957,7 +957,7 @@ class Program
 
 ##### 1. Agregación (rombo vacío)
 
-~ Un Auto puede existir aunque la Persona desaparezca.
+~ Un Aire Acondicionado puede existir aunque Auto desaparezca.
 
 ```csharp
 using System;
