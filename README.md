@@ -990,14 +990,15 @@ class Auto
     }
 }
 
+// "El aire acondicionado existe independientemente del auto y luego se asocia a él."
 class Program
 {
     static void Main()
     {
-        // El aire existe independientemente
+        // El aire existe independientemente: primero se crea
         AireAcondicionado aire = new AireAcondicionado("Samsung");
 
-        // Se agrega al auto
+        // Se agrega al auto: el Auto recibe una referencia a un objeto que ya existía.
         Auto auto = new Auto(aire);
 
         auto.MostrarAire();
